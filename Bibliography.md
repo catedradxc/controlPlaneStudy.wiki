@@ -1,5 +1,5 @@
 Here is a list of the bibliography I have been reading to this point:
-* X. Yan et al., "Aegis: Attribution of Control Plane Change Impact across Layers and Components for Cloud Systems," 2023 IEEE/ACM 45th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP), Melbourne, Australia, 2023, pp. 222-233, doi: 10.1109/ICSE-SEIP58684.2023.00026.
+* X. Yan et al., "Aegis: Attribution of Control Plane Change Impact across Layers and Components for Cloud Systems," 2023 IEEE/ACM 45th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP), Melbourne, Australia, 2023, pp. 222-233, doi: 10.1109/ICSE-SEIP58684.2023.00026. -> Probably the only paper I found that directly talks about the Control Plane in a SaaS environment, however not really the focus of the paper.
 * [Amazon SaaS whitepaper control plane section](https://docs.aws.amazon.com/whitepapers/latest/saas-architecture-fundamentals/control-plane-vs.-application-plane.html)
 * [Infrastructure SaaS - a control plane first architecture](https://www.thenile.dev/blog/infrastructure-saas)
 * [SaaS Control Plane? I can write one in a weekend](https://www.thenile.dev/blog/saas-is-hard)
